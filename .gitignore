@@ -1,0 +1,43 @@
+# Environment variables & Secrets (API keys, tokens, passwords)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+
+# macOS metadata (reveals folder structure & local file previews)
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor & IDE settings (can leak local file paths or personal workspaces)
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & Databases (can contain user data, IPs, or session tokens)
+*.log
+npm-debug.log*
+yarn-debug.log*
+*.sqlite
+*.sqlite3
+*.db
+
+# Dependencies & Build outputs
+node_modules/
+dist/
+build/
